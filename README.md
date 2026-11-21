@@ -1,0 +1,2 @@
+# ProviderHunter-modules
+Integration module
