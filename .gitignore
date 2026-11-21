@@ -1,0 +1,8 @@
+# nimic sensibil nu intra aici: fara .env, chei, secrete
+.env
+.env.*
+*.key
+*.pem
+/vendor/
+node_modules/
+.DS_Store
