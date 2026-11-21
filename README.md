@@ -9,8 +9,8 @@ to [ProviderHunter](https://providerhunter.com) in real time.
 ## How it works
 
 Each provider gets an **API key** in their ProviderHunter account
-(*Account → your listing → API & real-time sync*). Modules here use that key to
-keep your plans and stock up to date automatically.
+(*your listing → API & real-time sync*). Modules here use that key to keep your
+plans and stock up to date automatically.
 
 Two ways to sync:
 
@@ -35,13 +35,20 @@ Auth: `Authorization: Bearer <your-api-key>`
 `stock` (`in` / `limited` / `out`, or `true`/`false`, or a number:
 `<=0` out, `1–3` limited, `>3` in).
 
-## Planned modules
+## Modules
 
-- [ ] `sdk/php` — reference PHP client
-- [ ] `examples/` — curl / cron snippets
-- [ ] `whmcs/` — WHMCS addon/hook
+- [x] [`sdk/php`](sdk/php) — zero-dependency PHP client
+- [x] [`examples/`](examples) — push / stock / pull-feed / curl snippets
+- [ ] `whmcs/` — WHMCS addon *(next)*
 - [ ] `blesta/` — Blesta plugin
+
+## Quick start
+
+```bash
+export PROVIDERHUNTER_KEY=phk_your_key
+php examples/push-catalog.php
+```
 
 ## License
 
-TBD.
+[MIT](LICENSE).
