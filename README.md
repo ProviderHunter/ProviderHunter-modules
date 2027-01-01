@@ -39,8 +39,9 @@ Auth: `Authorization: Bearer <your-api-key>`
 
 - [x] [`sdk/php`](sdk/php) — zero-dependency PHP client
 - [x] [`examples/`](examples) — push / stock / pull-feed / curl snippets
-- [ ] `whmcs/` — WHMCS addon *(next)*
-- [ ] `blesta/` — Blesta plugin
+- [x] [`bench/`](bench) — PH-YABS server benchmark client (`run.sh`)
+- [ ] WHMCS addon — coming soon (in testing)
+- [ ] Blesta plugin — coming soon (in testing)
 
 ## Quick start
 
